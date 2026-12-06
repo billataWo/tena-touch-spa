@@ -33,7 +33,7 @@ const translations = {
     "footer.svc.book": { en: "Book a Session", am: "ቀጠሮ ያስይዙ" },
     "footer.hours.weekday": { en: "Mon–Sat: 9am–8pm", am: "ሰኞ–ቅዳሜ: ከጠዋቱ 3፡00 – ምሽቱ 2፡00" },
     "footer.hours.sunday": { en: "Sunday: 10am–6pm", am: "እሁድ: ከጠዋቱ 4፡00 – ቀኑ 12፡00" },
-    "footer.copy": { en: "© 2025 Tena Touch. All rights reserved.", am: "© 2025 Tena Touch. መብቱ በሕግ የተጠበቀ ነው።" },
+    "footer.copy": { en: "© <span class=\"js-year\">2026</span> Tena Touch. All rights reserved.", am: "© <span class=\"js-year\">2026</span> Tena Touch. መብቱ በሕግ የተጠበቀ ነው።" },
     "footer.made": { en: "Made with 💛 in Addis Ababa", am: "በአዲስ አበባ በ💛 የተሰራ" },
     "footer.made.privacy": { en: 'Made with 💛 in Addis Ababa · <a href="#">Privacy Policy</a>', am: 'በአዲስ አበባ በ💛 የተሰራ · <a href="#">የግላዊነት ፖሊሲ</a>' },
 
@@ -243,7 +243,7 @@ const translations = {
     "ct.info.label": { en: "How to Find Us", am: "እኛን ለማግኘት" },
     "ct.info.title": { en: "Contact Information", am: "የአድራሻ መረጃ" },
     "ct.loc.t": { en: "Our Location", am: "አድራሻችን" },
-    "ct.loc.desc": { en: "Bole Sub-City, Kirkos Woreda<br>Near Bole International Airport Road<br><strong style=\"color: var(--clay);\">Addis Ababa, Ethiopia</strong>", am: "ቦሌ ክፍለ ከተማ፣ ቂርቆስ ወረዳ<br>ከቦሌ ዓለም አቀፍ አውሮፕላን ማረፊያ መንገድ አጠገብ<br><strong style=\"color: var(--clay);\">አዲስ አበባ፣ ኢትዮጵያ</strong>" },
+    "ct.loc.desc": { en: "Bole Sub-City, Kirkos Woreda<br>Near Bole International Airport Road<br><strong>Addis Ababa, Ethiopia</strong>", am: "ቦሌ ክፍለ ከተማ፣ ቂርቆስ ወረዳ<br>ከቦሌ ዓለም አቀፍ አውሮፕላን ማረፊያ መንገድ አጠገብ<br><strong>አዲስ አበባ፣ ኢትዮጵያ</strong>" },
     "ct.phone.t": { en: "Call or WhatsApp Us", am: "ይደውሉልን ወይም በWhatsApp ያግኙን" },
     "ct.phone.desc": { en: "Available during business hours", am: "በስራ ሰዓታት ውስጥ ይገኛል" },
     "ct.email.t": { en: "Email Us", am: "ኢሜይል ይላኩልን" },
@@ -358,6 +358,10 @@ const translations = {
 };
 
 /* ─── Language Engine ─── */
+function updateYear() {
+    document.querySelectorAll('.js-year').forEach(el => { el.textContent = new Date().getFullYear(); });
+}
+
 function getLang() {
     return localStorage.getItem('tena-lang') || 'en';
 }
@@ -388,6 +392,8 @@ function applyLang(lang) {
         }
     });
 
+    updateYear();
+
     // Update language toggle button text (desktop + mobile)
     document.querySelectorAll('#langToggle, #langToggleMobile').forEach(btn => {
         const label = btn.querySelector('.lang-label');
@@ -408,6 +414,7 @@ function applyLang(lang) {
 
 /* Initialize on load */
 document.addEventListener('DOMContentLoaded', () => {
+    updateYear();
     const lang = getLang();
     if (lang !== 'en') {
         applyLang(lang);
