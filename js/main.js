@@ -58,18 +58,6 @@ if (hamburger && mobileNav) {
   });
 }
 
-/* --- Active Nav Link Highlighting --- */
-const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-document.querySelectorAll('.nav-links a, .nav-mobile a').forEach(link => {
-  const href = link.getAttribute('href');
-  if (href === currentPage) {
-    link.classList.add('active');
-    link.setAttribute('aria-current', 'page');
-  } else if (!link.classList.contains('btn')) {
-    link.classList.remove('active');
-  }
-});
-
 /* --- Intersection Observer: Scroll Animations --- */
 const animatedEls = document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right');
 

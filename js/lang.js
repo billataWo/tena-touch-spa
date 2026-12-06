@@ -6,6 +6,7 @@
 
 const translations = {
     // ─── SHARED: Navigation & General ───
+    "a11y.skip": { en: "Skip to content", am: "ወደ ዋናው ይዘት ይሂዱ" },
     "nav.home": { en: "Home", am: "ዋና ገጽ" },
     "nav.services": { en: "Services", am: "አገልግሎቶች" },
     "nav.about": { en: "About Us", am: "ስለ እኛ" },
@@ -249,14 +250,14 @@ const translations = {
     "ct.email.t": { en: "Email Us", am: "ኢሜይል ይላኩልን" },
     "ct.email.sub": { en: "We respond within 24 hours", am: "በ24 ሰዓታት ውስጥ ምላሽ እንሰጣለን" },
     "ct.hours.t": { en: "Business Hours", am: "የስራ ሰዓት" },
-    "ct.hours.desc": { en: "Monday – Saturday: <strong style=\"color: var(--dark);\">9:00 AM – 8:00 PM</strong><br>Sunday: <strong style=\"color: var(--dark);\">10:00 AM – 6:00 PM</strong>", am: "ሰኞ – ቅዳሜ: <strong style=\"color: var(--dark);\">ከጠዋቱ 3፡00 – ምሽቱ 2፡00</strong><br>እሁድ: <strong style=\"color: var(--dark);\">ከጠዋቱ 4፡00 – ቀኑ 12፡00</strong>" },
+    "ct.hours.desc": { en: "Monday – Saturday: <strong>9:00 AM – 8:00 PM</strong><br>Sunday: <strong>10:00 AM – 6:00 PM</strong>", am: "ሰኞ – ቅዳሜ: <strong>ከጠዋቱ 3፡00 – ምሽቱ 2፡00</strong><br>እሁድ: <strong>ከጠዋቱ 4፡00 – ቀኑ 12፡00</strong>" },
 
     "ct.map.title": { en: "Tena Touch Spa", am: "ጤና ታች ስፓ" },
     "ct.map.desc": { en: "Bole Sub-City, Kirkos Woreda<br>Near Bole International Airport Road<br>Addis Ababa, Ethiopia", am: "ቦሌ ክፍለ ከተማ፣ ቂርቆስ ወረዳ<br>ከቦሌ ዓለም አቀፍ አውሮፕላን ማረፊያ መንገድ አጠገብ<br>አዲስ አበባ፣ ኢትዮጵያ" },
     "ct.getting": { en: "Getting Here", am: "እንዴት መምጣት እንደሚችሉ" },
-    "ct.get.taxi": { en: "<span>🚕</span> <span><strong style=\"color:var(--cream);\">Taxi / Ride app:</strong> Ask for \"Bole Kirkos\" near the airport road</span>", am: "<span>🚕</span> <span><strong style=\"color:var(--cream);\">ታክሲ / ራይድ:</strong> በአውሮፕላን ማረፊያው መንገድ አጠገብ \"ቦሌ ቂርቆስ\" ብለው ይጠይቁ</span>" },
-    "ct.get.bus": { en: "<span>🚌</span> <span><strong style=\"color:var(--cream);\">Public transit:</strong> Take any Bole-bound minibus; alight at Kirkos junction</span>", am: "<span>🚌</span> <span><strong style=\"color:var(--cream);\">የህዝብ ትራንስፖርት:</strong> ወደ ቦሌ የሚሄድ ማንኛውንም ሚኒባስ ይውሰዱ፤ ቂርቆስ መገናኛ ላይ ይውረዱ</span>" },
-    "ct.get.park": { en: "<span>🅿️</span> <span><strong style=\"color:var(--cream);\">Parking:</strong> Free private parking available on-site</span>", am: "<span>🅿️</span> <span><strong style=\"color:var(--cream);\">መኪና ማቆሚያ:</strong> ነፃ የግል የመኪና ማቆሚያ በግቢው ውስጥ ይገኛል</span>" },
+    "ct.get.taxi": { en: "<span aria-hidden=\"true\">🚕</span> <span><strong>Taxi / Ride app:</strong> Ask for \"Bole Kirkos\" near the airport road</span>", am: "<span aria-hidden=\"true\">🚕</span> <span><strong>ታክሲ / ራይድ:</strong> በአውሮፕላን ማረፊያው መንገድ አጠገብ \"ቦሌ ቂርቆስ\" ብለው ይጠይቁ</span>" },
+    "ct.get.bus": { en: "<span aria-hidden=\"true\">🚌</span> <span><strong>Public transit:</strong> Take any Bole-bound minibus; alight at Kirkos junction</span>", am: "<span aria-hidden=\"true\">🚌</span> <span><strong>የህዝብ ትራንስፖርት:</strong> ወደ ቦሌ የሚሄድ ማንኛውንም ሚኒባስ ይውሰዱ፤ ቂርቆስ መገናኛ ላይ ይውረዱ</span>" },
+    "ct.get.park": { en: "<span aria-hidden=\"true\">🅿️</span> <span><strong>Parking:</strong> Free private parking available on-site</span>", am: "<span aria-hidden=\"true\">🅿️</span> <span><strong>መኪና ማቆሚያ:</strong> ነፃ የግል የመኪና ማቆሚያ በግቢው ውስጥ ይገኛል</span>" },
     "ct.maps": { en: "Open in Google Maps →", am: "በGoogle Maps ይክፈቱ →" },
 
     "ct.social.label": { en: "Follow the Journey", am: "ጉዞውን ይከታተሉ" },
@@ -269,15 +270,15 @@ const translations = {
 
     "ct.faq.label": { en: "Common Questions", am: "የተለመዱ ጥያቄዎች" },
     "ct.faq.title": { en: "Frequently Asked Questions", am: "በተደጋጋሚ የሚጠየቁ ጥያቄዎች" },
-    "ct.faq.q1": { en: "Do I need to arrive early? <span style=\"color: var(--gold);\">+</span>", am: "ቀደም ብዬ መድረስ አለብኝ? <span style=\"color: var(--gold);\">+</span>" },
+    "ct.faq.q1": { en: "Do I need to arrive early?", am: "ቀደም ብዬ መድረስ አለብኝ?" },
     "ct.faq.a1": { en: "We recommend arriving 10–15 minutes before your appointment. This allows you to change, complete a brief intake form, and settle into the serene environment before your session begins.", am: "ከቀጠሮዎ ከ10-15 ደቂቃዎች ቀደም ብለው እንዲደርሱ እንመክራለን። ይህ ክፍለ ጊዜዎ ከመጀመሩ በፊት ልብስዎን ለመቀየር፣ አጭር ቅጽ ለመሙላት እና በተረጋጋው ድባብ ውስጥ ለመላመድ ያስችልዎታ。" },
-    "ct.faq.q2": { en: "I have a skin allergy — is this safe? <span style=\"color: var(--gold);\">+</span>", am: "የቆዳ አለርጂ አለብኝ — ይህ ደህንነቱ የተጠበቀ ነው? <span style=\"color: var(--gold);\">+</span>" },
+    "ct.faq.q2": { en: "I have a skin allergy — is this safe?", am: "የቆዳ አለርጂ አለብኝ — ይህ ደህንነቱ የተጠበቀ ነው?" },
     "ct.faq.a2": { en: "Please note any allergies in the \"Special Requests\" field when booking, or call us before your visit. Our therapists will review your intake form and adjust the product selection to ensure your safety and comfort.", am: "እባክዎ ቦታ ሲያስይዙ በ\"ልዩ ጥያቄዎች\" ቦታ ላይ ማንኛውንም አለርጂ ይጥቀሱ፣ ወይም ከመምጣትዎ በፊት ይደውሉልን። ደህንነትዎን እና ምቾትዎን ለማረጋገጥ ቴራፒስቶቻችን ቅጽዎን ይገመግማሉ እና የምርት ምርጫውን ያስተካክላሉ።" },
-    "ct.faq.q3": { en: "What should I wear? <span style=\"color: var(--gold);\">+</span>", am: "ምን መልበስ አለብኝ? <span style=\"color: var(--gold);\">+</span>" },
+    "ct.faq.q3": { en: "What should I wear?", am: "ምን መልበስ አለብኝ?" },
     "ct.faq.a3": { en: "Comfortable, loose-fitting clothing is ideal for your arrival. During your session, you'll be provided with a robe and towel draping that ensures full modesty and comfort throughout.", am: "ለመምጣት ምቹ እና ሰፋ ያሉ ልብሶች ተስማሚ ናቸው። በክፍለ ጊዜዎ ውስጥ ሙሉ ደህንነትን እና ምቾትን የሚያረጋግጥ የመታጠቢያ ቀሚስ እና ፎጣ ይቀርብልዎታል።" },
-    "ct.faq.q4": { en: "How do I cancel or reschedule? <span style=\"color: var(--gold);\">+</span>", am: "እንዴት መሰረዝ ወይም ቀጠሮ መቀየር እችላለሁ? <span style=\"color: var(--gold);\">+</span>" },
+    "ct.faq.q4": { en: "How do I cancel or reschedule?", am: "እንዴት መሰረዝ ወይም ቀጠሮ መቀየር እችላለሁ?" },
     "ct.faq.a4": { en: "You may cancel or reschedule at no charge up to 24 hours before your appointment. Simply call or WhatsApp us on +251 911 000 000 and we'll take care of it.", am: "ከቀጠሮዎ 24 ሰዓታት በፊት ያለምንም ክፍያ መሰረዝ ወይም ቀጠሮ መቀየር ይችላሉ። በቀላሉ በ +251 911 000 000 ይደውሉልን ወይም በ WhatsApp ያሳውቁን፣ እኛ እናስተካክለዋለን።" },
-    "ct.faq.q5": { en: "Do you offer gift vouchers? <span style=\"color: var(--gold);\">+</span>", am: "የስጦታ ቫውቸሮችን ታቀርባላችሁ? <span style=\"color: var(--gold);\">+</span>" },
+    "ct.faq.q5": { en: "Do you offer gift vouchers?", am: "የስጦታ ቫውቸሮችን ታቀርባላችሁ?" },
     "ct.faq.a5": { en: "Yes! Gift vouchers for any service are available — a beautiful and meaningful gift for someone you care about. Contact us by phone or email to arrange a voucher.", am: "አዎ! ለማንኛውም አገልግሎት የስጦታ ቫውቸሮች ይገኛሉ — ለሚያስቡለት ሰው ቆንጆ እና ትርጉም ያለው ስጦታ። ቫውቸር ለማዘጋጀት በስልክ ወይም በኢሜይል ያግኙን።" },
 
     "ct.cta.label": { en: "Let's Connect", am: "እንገናኝ" },
@@ -336,7 +337,7 @@ const translations = {
     "bk.err.date": { en: "Please select a date.", am: "እባክዎ ቀን ይምረጡ።" },
     "bk.err.time": { en: "Please select a time.", am: "እባክዎ ሰዓት ይምረጡ።" },
 
-    "bk.note": { en: "<strong style=\"color: var(--dark);\">📋 Note:</strong> Submitting opens WhatsApp with your booking details ready to send. Our team will confirm your appointment within 2 hours. Payment is collected in person at Tena Touch.", am: "<strong style=\"color: var(--dark);\">📋 ማስታወሻ:</strong> ቅጹን ሲያስገቡ የቀጠሮ ዝርዝሮችዎ ለመላክ ተዘጋጅተው WhatsApp ይከፈታል። ቡድናችን በ2 ሰዓታት ውስጥ ቀጠሮዎን ያረጋግጥልዎታል። ክፍያ የሚፈጸመው በአካል ጤና ታች ሲመጡ ነው።" },
+    "bk.note": { en: "<strong>📋 Note:</strong> Submitting opens WhatsApp with your booking details ready to send. Our team will confirm your appointment within 2 hours. Payment is collected in person at Tena Touch.", am: "<strong>📋 ማስታወሻ:</strong> ቅጹን ሲያስገቡ የቀጠሮ ዝርዝሮችዎ ለመላክ ተዘጋጅተው WhatsApp ይከፈታል። ቡድናችን በ2 ሰዓታት ውስጥ ቀጠሮዎን ያረጋግጥልዎታል። ክፍያ የሚፈጸመው በአካል ጤና ታች ሲመጡ ነው።" },
     "bk.submit": { en: "Request My Session ✨", am: "ክፍለ ጊዜዬን ጠይቅ ✨" },
 
     "bk.success.t": { en: "One Last Step", am: "የመጨረሻ ደረጃ" },

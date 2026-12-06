@@ -38,16 +38,41 @@ Have a native Amharic speaker review `js/lang.js`, including the Amharic renderi
 
 ```text
 ├── assets/
-│   └── images/          # High-quality spa and wellness imagery
+│   ├── images/          # High-quality spa and wellness imagery
+│   └── favicon.svg      # Site icon
 ├── css/
-│   └── style.css        # Global styles, variables, and responsive media queries
+│   └── style.css        # Global styles, variables, components, and responsive media queries
 ├── js/
-│   ├── main.js          # Core functionality (nav, music toggle, form validation)
+│   ├── main.js          # Core functionality (nav, booking form, lightbox, testimonials)
 │   └── lang.js          # Translation dictionary and language switcher logic
+├── partials/
+│   ├── header.html      # Shared navbar + mobile menu (source of truth)
+│   └── footer.html      # Shared footer + floating buttons (source of truth)
+├── tools/
+│   └── build-layout.js  # Copies the partials into every page
 ├── index.html           # Homepage
 ├── services.html        # Detailed treatment offerings & pricing
 ├── about.html           # Brand story, mission, and therapist profiles
 ├── gallery.html         # Visual journey of the spa
 ├── contact.html         # Location, FAQ, and social links
 ├── booking.html         # Interactive reservation form
+├── robots.txt / sitemap.xml
 └── README.md            # Project documentation
+```
+
+## ✏️ Editing the Header or Footer
+
+The navbar, mobile menu, footer and floating buttons are identical on every page. Don't edit them inside the pages; edit `partials/header.html` or `partials/footer.html`, then run (Node.js, no install needed):
+
+```bash
+node tools/build-layout.js           # update all pages
+node tools/build-layout.js --check   # verify nothing is out of date (exit code 1 if it is)
+```
+
+The script marks the current page's nav link as active, gives the booking page a solid navbar, and leaves the floating "Book Now" button off the booking page. The pages remain plain static HTML, so there is still no build step to deploy.
+
+## 🎨 Styling Conventions
+
+* Use classes in `css/style.css`, not `style="…"` attributes. The only inline styles left are each page's hero background image and two image filters on the about page.
+* Colours come from the CSS variables in `:root`. For small text on light backgrounds use `--gold-text` (not `--gold`), which keeps contrast at WCAG AA.
+* Text inside `js/lang.js` replaces the element's HTML when the language changes, so keep markup there free of inline styles too.
