@@ -7,6 +7,9 @@
   <meta name="description"
     content="Tena Touch — Premium Ethiopian massage and wellness spa in Addis Ababa. Experience healing rooted in Ethiopian tradition. Book your session today." />
   <title>Tena Touch | Premium Ethiopian Massage & Wellness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/lang.js" defer></script>
 </head>
@@ -28,7 +31,7 @@
         <li><a href="booking.html" class="btn btn-gold nav-cta" id="bookNavBtn" data-i18n="nav.book">Book Now</a></li>
         <li>
           <button class="lang-toggle-btn" id="langToggle" aria-label="Switch Language">
-            🌐 <span class="lang-label">አማርኛ</span>
+            <span aria-hidden="true">🌐</span> <span class="lang-label">አማርኛ</span>
           </button>
         </li>
       </ul>
@@ -46,7 +49,7 @@
     <a href="contact.html" data-i18n="nav.contact">Contact</a>
     <a href="booking.html" class="btn btn-primary" style="text-align:center;" data-i18n="nav.book">Book Now</a>
     <button class="lang-toggle-mobile" id="langToggleMobile" aria-label="Switch Language">
-      🌐 <span class="lang-label">አማርኛ</span>
+      <span aria-hidden="true">🌐</span> <span class="lang-label">አማርኛ</span>
     </button>
   </nav>
 
@@ -89,21 +92,21 @@
             with world-class massage techniques to create an experience that heals body, mind, and spirit.</p>
           <div class="intro-features">
             <div class="intro-feature">
-              <div class="feature-icon">🌿</div>
+              <div class="feature-icon" aria-hidden="true">🌿</div>
               <div class="feature-text">
                 <h4 data-i18n="intro.feat1.t">Natural Ethiopian Ingredients</h4>
                 <p data-i18n="intro.feat1.p">Frankincense, moringa, eucalyptus & wildcrafted herbs</p>
               </div>
             </div>
             <div class="intro-feature">
-              <div class="feature-icon">✨</div>
+              <div class="feature-icon" aria-hidden="true">✨</div>
               <div class="feature-text">
                 <h4 data-i18n="intro.feat2.t">Certified Expert Therapists</h4>
                 <p data-i18n="intro.feat2.p">Trained in both traditional and modern massage techniques</p>
               </div>
             </div>
             <div class="intro-feature">
-              <div class="feature-icon">🏛️</div>
+              <div class="feature-icon" aria-hidden="true">🏛️</div>
               <div class="feature-text">
                 <h4 data-i18n="intro.feat3.t">Luxurious Private Suites</h4>
                 <p data-i18n="intro.feat3.p">Beautifully designed rooms honoring Ethiopian aesthetics</p>
@@ -127,7 +130,7 @@
       </div>
       <div class="services-grid">
         <div class="service-card fade-in stagger-1">
-          <div class="service-icon">🤲</div>
+          <div class="service-icon" aria-hidden="true">🤲</div>
           <h3 data-i18n="svc.trad">Traditional Ethiopian</h3>
           <p data-i18n="svc.trad.p">A sacred ritual passed through generations — deep rhythmic strokes using warm herbal
             oils and frankincense steam.</p>
@@ -138,11 +141,11 @@
           <div class="service-price"><span data-i18n="sp.trad.price">2,200 ETB</span> <span data-i18n="svc.session">/
               session</span></div>
           <br>
-          <a href="booking.html" class="btn btn-primary" style="margin-top:0.5rem;" id="bookTrad"
+          <a href="booking.html?service=traditional" class="btn btn-primary" style="margin-top:0.5rem;" id="bookTrad"
             data-i18n="svc.book">Book This</a>
         </div>
         <div class="service-card fade-in stagger-2">
-          <div class="service-icon">💆</div>
+          <div class="service-icon" aria-hidden="true">💆</div>
           <h3 data-i18n="svc.deep">Deep Tissue Massage</h3>
           <p data-i18n="svc.deep.p">Targeted pressure techniques to release chronic muscle tension, improve posture, and
             restore deep tissue health.</p>
@@ -152,11 +155,11 @@
           </div>
           <div class="service-price"><span>1,800 ETB</span> <span data-i18n="svc.session">/ session</span></div>
           <br>
-          <a href="booking.html" class="btn btn-primary" style="margin-top:0.5rem;" id="bookDeep"
+          <a href="booking.html?service=deep_tissue" class="btn btn-primary" style="margin-top:0.5rem;" id="bookDeep"
             data-i18n="svc.book">Book This</a>
         </div>
         <div class="service-card fade-in stagger-3">
-          <div class="service-icon">🌸</div>
+          <div class="service-icon" aria-hidden="true">🌸</div>
           <h3 data-i18n="svc.relax">Relaxation Massage</h3>
           <p data-i18n="svc.relax.p">Gentle, flowing strokes to melt away stress — a deeply calming experience perfect
             for the mind and nervous system.</p>
@@ -166,11 +169,11 @@
           </div>
           <div class="service-price"><span>1,500 ETB</span> <span data-i18n="svc.session">/ session</span></div>
           <br>
-          <a href="booking.html" class="btn btn-primary" style="margin-top:0.5rem;" id="bookRelax"
+          <a href="booking.html?service=relaxation" class="btn btn-primary" style="margin-top:0.5rem;" id="bookRelax"
             data-i18n="svc.book">Book This</a>
         </div>
         <div class="service-card fade-in stagger-4">
-          <div class="service-icon">🌺</div>
+          <div class="service-icon" aria-hidden="true">🌺</div>
           <h3 data-i18n="svc.aroma">Aromatherapy</h3>
           <p data-i18n="svc.aroma.p">Ethiopian essential oils — teff, moringa, and rose — diffused during massage to
             elevate your senses and mood.</p>
@@ -180,7 +183,7 @@
           </div>
           <div class="service-price"><span>1,900 ETB</span> <span data-i18n="svc.session">/ session</span></div>
           <br>
-          <a href="booking.html" class="btn btn-primary" style="margin-top:0.5rem;" id="bookAroma"
+          <a href="booking.html?service=aromatherapy" class="btn btn-primary" style="margin-top:0.5rem;" id="bookAroma"
             data-i18n="svc.book">Book This</a>
         </div>
       </div>
@@ -326,21 +329,21 @@
         <div>
           <h5 data-i18n="footer.contact">Contact</h5>
           <div class="footer-contact-item">
-            <span>📍</span>
+            <span aria-hidden="true">📍</span>
             <span data-i18n="ct.loc.desc">Bole Sub-City, Kirkos Woreda<br>Near Bole International Airport
               Road<br><strong style="color: var(--clay);">Addis Ababa, Ethiopia</strong></span>
           </div>
           <div class="footer-contact-item">
-            <span>📞</span>
+            <span aria-hidden="true">📞</span>
             <span><a href="tel:+251911000000" style="color:rgba(248,241,231,0.7)">+251 911 000 000</a></span>
           </div>
           <div class="footer-contact-item">
-            <span>✉️</span>
+            <span aria-hidden="true">✉️</span>
             <span><a href="mailto:hello@tenatouch.com"
                 style="color:rgba(248,241,231,0.7)">hello@tenatouch.com</a></span>
           </div>
           <div class="footer-contact-item">
-            <span>🕐</span>
+            <span aria-hidden="true">🕐</span>
             <span><span data-i18n="footer.hours.weekday">Mon–Sat: 9am–8pm</span><br><span
                 data-i18n="footer.hours.sunday">Sunday: 10am–6pm</span></span>
           </div>
@@ -359,7 +362,7 @@
   </div>
 
   <button class="music-toggle paused" id="musicToggle" aria-label="Toggle ambient music">
-    <span class="music-icon">🎵</span>
+    <span class="music-icon" aria-hidden="true">🎵</span>
     <div class="music-waves" aria-hidden="true">
       <span></span><span></span><span></span>
     </div>

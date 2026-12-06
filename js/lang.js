@@ -284,6 +284,8 @@ const translations = {
     "ct.cta.title": { en: "We'd Love to Hear from You", am: "ከእርስዎ መስማት እንወዳለን" },
     "ct.cta.p": { en: "Whether you have a question or you're ready to book — we're just a message away.", am: "ጥያቄ ቢኖርዎትም ወይም ቀጠሮ ለማስያዝ ዝግጁ ቢሆኑ — አንድ መልዕክት ብቻ ይርቁናል።" },
     "ct.cta.book": { en: "Book a Session", am: "ቀጠሮ ያስይዙ" },
+    "ct.book.btn": { en: "Book a Session", am: "ቀጠሮ ያስይዙ" },
+    "ct.call.btn": { en: "Call Now", am: "አሁን ይደውሉ" },
     "ct.cta.call": { en: "Call Us Now", am: "አሁን ይደውሉልን" },
 
     // ─── BOOKING PAGE ───
@@ -304,6 +306,7 @@ const translations = {
 
     "bk.session": { en: "2. Your Session", am: "2. ክፍለ ጊዜዎ" },
     "bk.form.service": { en: "Select Service <span class=\"required\">*</span>", am: "አገልግሎት ይምረጡ <span class=\"required\">*</span>" },
+    "bk.opt.deep_price": { en: "1,800 ETB", am: "1,800 ብር" },
     "bk.opt.choose": { en: "— Choose a massage service —", am: "— የማሳጅ አገልግሎት ይምረጡ —" },
     "bk.opt.trad": { en: "Traditional Ethiopian Massage (90 min) — 2,200 ETB", am: "የኢትዮጵያ ባህላዊ ማሳጅ (90 ደቂቃ) — 2,200 ብር" },
     "bk.opt.deep": { en: "Deep Tissue Massage (60 min) — 1,800 ETB", am: "ጥልቅ የቲሹ ማሳጅ (60 ደቂቃ) — 1,800 ብር" },
@@ -333,11 +336,12 @@ const translations = {
     "bk.err.date": { en: "Please select a date.", am: "እባክዎ ቀን ይምረጡ።" },
     "bk.err.time": { en: "Please select a time.", am: "እባክዎ ሰዓት ይምረጡ።" },
 
-    "bk.note": { en: "<strong style=\"color: var(--dark);\">📋 Note:</strong> This is a reservation request. Our team will call you within 2 hours to confirm your booking. Payment is collected in-person at Tena Touch.", am: "<strong style=\"color: var(--dark);\">📋 ማስታወሻ:</strong> ይህ የቀጠሮ መጠየቂያ ነው። ቀጠሮዎን ለማረጋገጥ ቡድናችን በ2 ሰዓታት ውስጥ ይደውልልዎታል። ክፍያ የሚፈጸመው በአካል ጤና ታች ሲመጡ ነው።" },
+    "bk.note": { en: "<strong style=\"color: var(--dark);\">📋 Note:</strong> Submitting opens WhatsApp with your booking details ready to send. Our team will confirm your appointment within 2 hours. Payment is collected in person at Tena Touch.", am: "<strong style=\"color: var(--dark);\">📋 ማስታወሻ:</strong> ቅጹን ሲያስገቡ የቀጠሮ ዝርዝሮችዎ ለመላክ ተዘጋጅተው WhatsApp ይከፈታል። ቡድናችን በ2 ሰዓታት ውስጥ ቀጠሮዎን ያረጋግጥልዎታል። ክፍያ የሚፈጸመው በአካል ጤና ታች ሲመጡ ነው።" },
     "bk.submit": { en: "Request My Session ✨", am: "ክፍለ ጊዜዬን ጠይቅ ✨" },
 
-    "bk.success.t": { en: "Booking Request Received!", am: "የቀጠሮ ጥያቄዎን ተቀብለናል!" },
-    "bk.success.p": { en: "Thank you for choosing Tena Touch. Our team will call you within 2 hours to confirm your appointment. We can't wait to welcome you.", am: "ጤና ታች (Tena Touch) ስለመረጡ እናመሰግናለን። ቡድናችን ቀጠሮዎን ለማረጋገጥ በ2 ሰዓታት ውስጥ ይደውልልዎታል። እርስዎን ለማስተናገድ በጉጉት እንጠብቃለን።" },
+    "bk.success.t": { en: "One Last Step", am: "የመጨረሻ ደረጃ" },
+    "bk.success.p": { en: "WhatsApp has opened with your booking details. Press send, and our team will confirm your appointment within 2 hours. If WhatsApp didn't open, use the button below.", am: "የቀጠሮ ዝርዝሮችዎ በWhatsApp ተዘጋጅተዋል። መልዕክቱን ይላኩ፤ ቡድናችን በ2 ሰዓታት ውስጥ ቀጠሮዎን ያረጋግጥልዎታል። WhatsApp ካልተከፈተ ከታች ያለውን ቁልፍ ይጫኑ።" },
+    "bk.wa.send": { en: "Send on WhatsApp", am: "በWhatsApp ይላኩ" },
     "bk.home": { en: "Return to Home", am: "ወደ ዋናው ገጽ ይመለሱ" },
 
     "bk.whyus": { en: "Why Tena Touch", am: "ለምን ጤና ታችን ይመርጣሉ" },

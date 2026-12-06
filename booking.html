@@ -7,13 +7,16 @@
     <meta name="description"
         content="Book your premium massage session at Tena Touch in Addis Ababa. Select your service, date, and time — it's easy and takes under 2 minutes." />
     <title>Book a Session | Tena Touch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" />
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/lang.js" defer></script>
 </head>
 
 <body>
 
-    <nav class="navbar" id="navbar">
+    <nav class="navbar scrolled" data-solid id="navbar">
         <div class="container">
             <a class="nav-logo" href="index.html">
                 <span class="logo-main">Tena Touch</span>
@@ -189,9 +192,9 @@
                         style="background: var(--cream); border-radius: var(--radius-md); padding: 1.2rem; margin-bottom: 1.5rem; border-left: 4px solid var(--gold);">
                         <p style="font-size: 0.88rem; color: var(--text-muted); margin: 0; line-height: 1.7;"
                             data-i18n="bk.note">
-                            <strong style="color: var(--dark);">📋 Note:</strong> This is a reservation request. Our
-                            team will call you within 2 hours to confirm your booking. Payment is collected in-person at
-                            Tena Touch.
+                            <strong style="color: var(--dark);">📋 Note:</strong> Submitting opens WhatsApp with your
+                            booking details ready to send. Our team will confirm your appointment within 2 hours.
+                            Payment is collected in person at Tena Touch.
                         </p>
                     </div>
 
@@ -201,14 +204,17 @@
                 </form>
 
                 <div class="booking-success" id="bookingSuccess">
-                    <div class="success-icon">🌿</div>
-                    <h2 style="color: var(--clay);" data-i18n="bk.success.t">Booking Request Received!</h2>
-                    <p style="color: var(--text-muted); margin-top: 0.8rem;" data-i18n="bk.success.p">Thank you for
-                        choosing Tena Touch. Our
-                        team will call you within 2 hours to confirm your appointment. We can't wait to welcome you.</p>
-                    <br>
-                    <a href="index.html" class="btn btn-primary" style="display:inline-flex;" id="backHomeBtn"
-                        data-i18n="bk.home">Return to Home</a>
+                    <div class="success-icon" aria-hidden="true">🌿</div>
+                    <h2 style="color: var(--clay);" data-i18n="bk.success.t">One Last Step</h2>
+                    <p style="color: var(--text-muted); margin-top: 0.8rem;" data-i18n="bk.success.p">WhatsApp has
+                        opened with your booking details. Press send, and our team will confirm your appointment within
+                        2 hours. If WhatsApp didn't open, use the button below.</p>
+                    <div class="booking-success-actions">
+                        <a href="#" class="btn btn-gold" id="whatsappSend" target="_blank" rel="noopener"
+                            data-i18n="bk.wa.send">Send on WhatsApp</a>
+                        <a href="index.html" class="btn btn-outline-dark" id="backHomeBtn"
+                            data-i18n="bk.home">Return to Home</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -224,25 +230,25 @@
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
                 <div class="cultural-item fade-in stagger-1"
                     style="background: var(--white); border: none; box-shadow: var(--shadow-sm);">
-                    <div class="ci-icon">🌟</div>
+                    <div class="ci-icon" aria-hidden="true">🌟</div>
                     <h4 data-i18n="bk.why.card1.t">5-Star Rated</h4>
                     <p data-i18n="bk.why.card1.p">Consistently rated 5 stars by hundreds of guests across platforms.</p>
                 </div>
                 <div class="cultural-item fade-in stagger-2"
                     style="background: var(--white); border: none; box-shadow: var(--shadow-sm);">
-                    <div class="ci-icon">🤲</div>
+                    <div class="ci-icon" aria-hidden="true">🤲</div>
                     <h4 data-i18n="bk.why.card2.t">Expert Therapists</h4>
                     <p data-i18n="bk.why.card2.p">All therapists are certified with years of specialized training.</p>
                 </div>
                 <div class="cultural-item fade-in stagger-3"
                     style="background: var(--white); border: none; box-shadow: var(--shadow-sm);">
-                    <div class="ci-icon">🌿</div>
+                    <div class="ci-icon" aria-hidden="true">🌿</div>
                     <h4 data-i18n="bk.why.card3.t">Natural Products</h4>
                     <p data-i18n="bk.why.card3.p">100% natural Ethiopian ingredients — no synthetics, ever.</p>
                 </div>
                 <div class="cultural-item fade-in stagger-4"
                     style="background: var(--white); border: none; box-shadow: var(--shadow-sm);">
-                    <div class="ci-icon">🔒</div>
+                    <div class="ci-icon" aria-hidden="true">🔒</div>
                     <h4 data-i18n="bk.why.card4.t">Private & Safe</h4>
                     <p data-i18n="bk.why.card4.p">Completely private suites, professional standards, total discretion.
                     </p>
@@ -281,9 +287,9 @@
                 </div>
                 <div>
                     <h5 data-i18n="footer.contact">Contact</h5>
-                    <div class="footer-contact-item"><span>📍</span><span>Bole Sub-City, Addis Ababa</span></div>
-                    <div class="footer-contact-item"><span>📞</span><span>+251 911 000 000</span></div>
-                    <div class="footer-contact-item"><span>✉️</span><span>hello@tenatouch.com</span></div>
+                    <div class="footer-contact-item"><span aria-hidden="true">📍</span><span>Bole Sub-City, Addis Ababa</span></div>
+                    <div class="footer-contact-item"><span aria-hidden="true">📞</span><span>+251 911 000 000</span></div>
+                    <div class="footer-contact-item"><span aria-hidden="true">✉️</span><span>hello@tenatouch.com</span></div>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -294,19 +300,10 @@
     </footer>
 
     <button class="music-toggle paused" id="musicToggle" aria-label="Toggle ambient music">
-        <span class="music-icon">🎵</span>
+        <span class="music-icon" aria-hidden="true">🎵</span>
         <div class="music-waves"><span></span><span></span><span></span></div>
         <span class="music-label" data-i18n="music.off">Music Off</span>
     </button>
-
-    <script>
-        // Set min date for date picker to today
-        const dateInput = document.getElementById('date');
-        if (dateInput) {
-            const today = new Date().toISOString().split('T')[0];
-            dateInput.setAttribute('min', today);
-        }
-    </script>
     <script src="js/main.js"></script>
 </body>
 
